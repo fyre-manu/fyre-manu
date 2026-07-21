@@ -12,8 +12,6 @@
 [![Scholar](https://img.shields.io/badge/google%20scholar-publications-e8e8ea?style=for-the-badge&labelColor=0a0a0a&logo=googlescholar&logoColor=e8e8ea)](https://scholar.google.com/citations?hl=en&user=MaDCQm8AAAAJ)
 [![Instagram](https://img.shields.io/badge/instagram-fyre.__.manu-e8e8ea?style=for-the-badge&labelColor=0a0a0a&logo=instagram&logoColor=e8e8ea)](https://www.instagram.com/fyre._.manu/)
 
-<img src="https://komarev.com/ghpvc/?username=fyre-manu&style=flat-square&color=6c6e73&label=profile+views" alt="profile views"/>
-
 </div>
 
 <br/>
@@ -41,7 +39,9 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a0a0a,100:0a0a0a&height=2&section=header" width="100%"/>
+<div align="center">
+<img src="https://raw.githubusercontent.com/fyre-manu/fyre-manu/main/assets/signal.svg" width="100%" alt="signal"/>
+</div>
 
 ### Four fields, one throughline
 
@@ -123,10 +123,4 @@ Founder of Meridian, an AI-guided self-discovery platform. Headed to Georgia Tec
 
 </details>
 
-<br/>
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/fyre-manu/fyre-manu/output/github-contribution-grid-snake.svg" width="100%" alt="contribution snake"/>
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,50:1a1a1a,100:0a0a0a&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,50:1a1a1a,100:0a0a0a&height=100&section=footer" width="100%"/>
